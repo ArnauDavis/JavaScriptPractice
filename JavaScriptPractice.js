@@ -1,3 +1,20 @@
+// Create a class Ghost
+
+// Ghost objects are instantiated without any arguments.
+
+// Ghost objects are given a random color attribute of "white" or "yellow" or "purple" or "red" when instantiated
+
+// ghost = new Ghost();
+// ghost.color //=> "white" or "yellow" or "purple" or "red"
+
+let Ghost = function() {
+  const colors = ['white', 'yellow', 'purple', 'red']
+  const random = Math.floor(Math.random()*colors.length)
+  this.color = colors[random]
+};
+
+
+
 // You are given a string representing a number in binary. Your task is to delete all the unset bits in this string and return the corresponding number (after keeping only the '1's).
 // Examples
 
