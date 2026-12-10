@@ -1,3 +1,33 @@
+// In each string there are a few characters that are different. An example is:
+
+// String 1: "abcdefg"
+// String 2: "abcqetg"
+
+// Notice how the "d" from String 1 has become a "q" in String 2, and "f" from String 1 has become a "t" in String 2.
+
+// Write a program that will compare the two strings and return a list with the positions where the two strings differ. In the example above, your program should return [3, 5] 
+// because String 1 is different from String 2 at positions 3 and 5.
+
+// NOTES:
+
+// • If both strings are the same, return []
+
+// • Both strings will always be the same length
+
+// • Capitalization and punctuation matter
+
+function spot(s1,s2){
+  let ans = []
+  for(let i=0;i<s1.length;i++){
+    if(s1[i]!==s2[i]){
+      ans.push(i)
+    }
+  }
+  return ans
+}
+
+
+
 // Your function receives an array of integers as input. Your task is to determine whether the numbers are in ascending order. An array is said to be in ascending order if there are no two adjacent integers where the left 
 // integer exceeds the right integer in value.
 
