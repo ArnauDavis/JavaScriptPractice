@@ -1,3 +1,16 @@
+// You will be given an array and a limit value, you must check that all values in the array are less than or equal to limit. 
+// If they all are, return true. Else, return false.
+
+// You can assume all values in the array are numbers.
+
+// Do not use loops. Do not modify input array.
+
+function smallEnough(a, limit){
+   return a.filter((x)=>x<=limit).length===a.length? true : false
+}
+
+
+
 // In each string there are a few characters that are different. An example is:
 
 // String 1: "abcdefg"
