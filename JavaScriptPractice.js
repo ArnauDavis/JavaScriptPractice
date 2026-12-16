@@ -1,3 +1,23 @@
+// You will be given an array of numbers in which two numbers occur once and the rest occur only twice. Your task will be to return the sum of the numbers that occur only once.
+
+// For example, repeats([4,5,7,5,4,8]) = 15 because only the numbers 7 and 8 occur once, and their sum is 15. Every other number occurs twice. 
+
+function repeats(arr){
+  let ans = 0
+  let count = arr.reduce((acc, curr) => {
+    acc[curr] = (acc[curr] || 0) + 1
+    return acc
+  }, {})
+  for(const [key, value] of Object.entries(count)) {
+    if(value==1){
+      ans+=Number(key)
+    }
+  }
+  return ans
+}
+
+
+
 // You will be given an array and a limit value, you must check that all values in the array are less than or equal to limit. 
 // If they all are, return true. Else, return false.
 
